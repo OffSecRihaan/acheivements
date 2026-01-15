@@ -1,5 +1,6 @@
 <svg width="720" height="200" viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg">
   <style>
+    .bg { fill: #000000; }
     .card {
       fill: none;
       stroke: #f5c518;
@@ -10,24 +11,22 @@
       fill: #f5c518;
     }
     .title {
-      fill: #111;
+      fill: #f5c518;
       font-size: 14px;
       font-weight: 600;
       font-family: Inter, Arial, sans-serif;
       dominant-baseline: middle;
     }
     .status {
-      fill: #555;
+      fill: #e6d27a;
       font-size: 12px;
       font-family: Inter, Arial, sans-serif;
       dominant-baseline: middle;
     }
-
-    @media (prefers-color-scheme: dark) {
-      .title { fill: #e6edf3; }
-      .status { fill: #9da7b3; }
-    }
   </style>
+
+  <!-- Background -->
+  <rect class="bg" x="0" y="0" width="720" height="200" rx="18"/>
 
   <!-- Card 1 -->
   <rect class="card" x="20" y="30" width="210" height="60"/>
